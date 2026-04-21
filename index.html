@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammad Ashikujjaman — Environmental Engineer</title>
+<meta name="description" content="MSc Environmental Engineering, Imperial College London. Water, sustainability and energy-transition engineer with a petroleum engineering foundation and multilingual fluency across six languages.">
+<meta name="author" content="Mohammad Ashikujjaman">
+
+<!-- Open Graph / social -->
+<meta property="og:title" content="Mohammad Ashikujjaman — Environmental Engineer">
+<meta property="og:description" content="MSc Environmental Engineering, Imperial College London. Water, sustainability and energy transition.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+
+<!-- Inline SVG favicon -->
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22><rect width=%2248%22 height=%2248%22 rx=%2210%22 fill=%22%23122b3a%22/><text x=%2250%25%22 y=%2258%25%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-family=%22serif%22 font-size=%2224%22 font-weight=%22700%22 fill=%22%23d4a574%22>M</text></svg>">
+
+<!-- Fonts: Inter for body, Fraunces for display -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --bg-alt: #f4f1ea;
+    --ink: #0f1a23;
+    --ink-2: #334155;
+    --ink-3: #64748b;
+    --line: #e7e0d3;
+    --accent: #1e3a5f;      /* deep ocean blue */
+    --accent-warm: #b8822f; /* warm ochre */
+    --accent-green: #2d5a3d;/* sustainability green */
+    --max-w: 1080px;
+    --radius: 10px;
+    --shadow-sm: 0 1px 2px rgba(15, 26, 35, 0.04);
+    --shadow-md: 0 8px 28px rgba(15, 26, 35, 0.08);
+    --shadow-lg: 0 20px 60px rgba(15, 26, 35, 0.12);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 17px;
+    line-height: 1.65;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: var(--accent-warm); color: #fff; }
+
+  .serif { font-family: 'Fraunces', Georgia, serif; font-optical-sizing: auto; letter-spacing: -0.01em; }
+
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(30,58,95,0.25); transition: all 0.15s ease; }
+  a:hover { border-bottom-color: var(--accent); color: var(--accent-warm); border-bottom-color: var(--accent-warm); }
+
+  .container { max-width: var(--max-w); margin: 0 auto; padding: 0 32px; }
+
+  /* ---------- NAV ---------- */
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(251, 250, 247, 0.82);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  nav.scrolled { border-bottom-color: var(--line); box-shadow: var(--shadow-sm); }
+  nav .inner {
+    max-width: var(--max-w); margin: 0 auto; padding: 16px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand {
+    font-family: 'Fraunces', serif;
+    font-weight: 600; font-size: 18px; letter-spacing: -0.02em;
+    color: var(--ink); border: none;
+  }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a {
+    font-size: 14px; font-weight: 500; color: var(--ink-2);
+    border: none; letter-spacing: 0.01em;
+  }
+  .nav-links a:hover { color: var(--accent); }
+  @media (max-width: 680px) { .nav-links { display: none; } }
+
+  /* ---------- HERO ---------- */
+  .hero { padding: 110px 0 90px; position: relative; overflow: hidden; }
+  .hero::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(1100px 420px at 85% -10%, rgba(184, 130, 47, 0.09), transparent 60%),
+                radial-gradient(800px 340px at -10% 110%, rgba(30, 58, 95, 0.07), transparent 60%);
+  }
+  .hero-content { position: relative; }
+  .eyebrow {
+    font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent-warm); margin-bottom: 22px;
+    display: inline-flex; align-items: center; gap: 10px;
+  }
+  .eyebrow::before {
+    content: ''; width: 28px; height: 1px; background: var(--accent-warm);
+  }
+  h1.name {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: clamp(44px, 7vw, 82px);
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin-bottom: 26px;
+  }
+  h1.name em { font-style: italic; font-weight: 400; color: var(--accent); }
+  .tagline {
+    font-size: clamp(18px, 2vw, 22px);
+    font-weight: 400; line-height: 1.5; color: var(--ink-2);
+    max-width: 640px; margin-bottom: 40px;
+  }
+  .hero-meta {
+    display: flex; flex-wrap: wrap; gap: 28px 40px;
+    font-size: 14px; color: var(--ink-3); font-weight: 500;
+  }
+  .hero-meta div { display: flex; align-items: center; gap: 8px; }
+  .hero-meta svg { width: 16px; height: 16px; stroke-width: 1.8; color: var(--accent); }
+  .hero-meta strong { color: var(--ink); font-weight: 600; }
+
+  /* ---------- SECTION ---------- */
+  section { padding: 80px 0; border-top: 1px solid var(--line); }
+  .section-label {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--accent-warm); margin-bottom: 14px;
+  }
+  h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500; font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.15; letter-spacing: -0.02em; color: var(--ink);
+    margin-bottom: 44px; max-width: 720px;
+  }
+  h2 em { font-style: italic; color: var(--accent); font-weight: 400; }
+
+  /* ---------- ABOUT ---------- */
+  .about-grid {
+    display: grid; grid-template-columns: 1.6fr 1fr; gap: 64px; align-items: start;
+  }
+  .about-text p { margin-bottom: 20px; color: var(--ink-2); font-size: 17px; line-height: 1.75; }
+  .about-text p:last-child { margin-bottom: 0; }
+  .about-text strong { color: var(--ink); font-weight: 600; }
+  .facts {
+    background: var(--bg-alt); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 28px 30px;
+  }
+  .facts h3 {
+    font-family: 'Fraunces', serif; font-weight: 600; font-size: 18px;
+    margin-bottom: 18px; color: var(--ink);
+  }
+  .facts ul { list-style: none; }
+  .facts li {
+    padding: 11px 0; border-bottom: 1px solid var(--line);
+    font-size: 14px; display: flex; justify-content: space-between; gap: 16px;
+  }
+  .facts li:last-child { border-bottom: none; }
+  .facts .k { color: var(--ink-3); font-weight: 500; }
+  .facts .v { color: var(--ink); font-weight: 600; text-align: right; }
+  @media (max-width: 780px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
+
+  /* ---------- TIMELINE (experience / education) ---------- */
+  .timeline { position: relative; padding-left: 32px; }
+  .timeline::before {
+    content: ''; position: absolute; left: 7px; top: 6px; bottom: 6px;
+    width: 1px; background: linear-gradient(to bottom, var(--line) 0%, var(--line) 85%, transparent);
+  }
+  .entry { position: relative; padding-bottom: 44px; }
+  .entry:last-child { padding-bottom: 0; }
+  .entry::before {
+    content: ''; position: absolute; left: -32px; top: 8px;
+    width: 15px; height: 15px; border-radius: 50%;
+    background: var(--bg); border: 2px solid var(--accent);
+    box-shadow: 0 0 0 4px var(--bg);
+  }
+  .entry.highlight::before { background: var(--accent-warm); border-color: var(--accent-warm); }
+  .entry-head {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+    margin-bottom: 6px; flex-wrap: wrap;
+  }
+  .entry-role { font-family: 'Fraunces', serif; font-weight: 600; font-size: 20px; color: var(--ink); letter-spacing: -0.01em; }
+  .entry-meta {
+    font-size: 13px; color: var(--ink-3); font-weight: 500;
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .entry-company {
+    font-size: 15px; color: var(--accent); font-weight: 500;
+    margin-bottom: 14px;
+  }
+  .entry-company span.sep { color: var(--ink-3); margin: 0 8px; font-weight: 400; }
+  .entry-company .location { color: var(--ink-3); font-weight: 400; font-style: italic; }
+  .entry ul { list-style: none; }
+  .entry li {
+    position: relative; padding-left: 20px; margin-bottom: 10px;
+    color: var(--ink-2); font-size: 15.5px; line-height: 1.65;
+  }
+  .entry li::before {
+    content: ''; position: absolute; left: 0; top: 10px;
+    width: 8px; height: 1px; background: var(--ink-3);
+  }
+
+  /* ---------- PROJECT CARD ---------- */
+  .project-card {
+    background: linear-gradient(135deg, #122b3a 0%, #1e3a5f 100%);
+    color: #fbfaf7; padding: 48px 52px; border-radius: 14px;
+    position: relative; overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+  .project-card::before {
+    content: ''; position: absolute; right: -60px; top: -60px;
+    width: 260px; height: 260px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(184,130,47,0.18), transparent 70%);
+  }
+  .project-card .eyebrow { color: #d4a574; }
+  .project-card .eyebrow::before { background: #d4a574; }
+  .project-card h3 {
+    font-family: 'Fraunces', serif; font-weight: 500;
+    font-size: clamp(24px, 3vw, 32px); line-height: 1.2;
+    margin-bottom: 16px; letter-spacing: -0.01em;
+  }
+  .project-card p { color: rgba(251,250,247,0.82); margin-bottom: 16px; font-size: 16px; line-height: 1.7; }
+  .project-card p:last-of-type { margin-bottom: 28px; }
+  .project-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    font-size: 12px; font-weight: 500; letter-spacing: 0.02em;
+    padding: 6px 12px; border-radius: 999px;
+    background: rgba(212,165,116,0.12); color: #d4a574;
+    border: 1px solid rgba(212,165,116,0.3);
+  }
+  @media (max-width: 560px) { .project-card { padding: 32px 28px; } }
+
+  /* ---------- SKILLS ---------- */
+  .skills-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;
+  }
+  .skill-block {
+    padding: 28px; border: 1px solid var(--line); border-radius: var(--radius);
+    background: var(--bg); transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .skill-block:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: rgba(30,58,95,0.2); }
+  .skill-block h3 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: 18px; margin-bottom: 16px; color: var(--ink);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .skill-block h3 svg { width: 18px; height: 18px; color: var(--accent-warm); stroke-width: 1.8; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+  .chip {
+    font-size: 13px; color: var(--ink-2); font-weight: 500;
+    padding: 5px 11px; border-radius: 6px;
+    background: var(--bg-alt); border: 1px solid var(--line);
+  }
+
+  /* ---------- LANGUAGES ---------- */
+  .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+  .lang {
+    padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius);
+    background: var(--bg);
+  }
+  .lang .l-name { font-family: 'Fraunces', serif; font-weight: 600; font-size: 17px; color: var(--ink); margin-bottom: 4px; }
+  .lang .l-level { font-size: 13px; color: var(--ink-3); font-weight: 500; }
+  .lang .bar {
+    height: 3px; background: var(--line); border-radius: 2px; margin-top: 12px; overflow: hidden;
+  }
+  .lang .bar span { display: block; height: 100%; background: linear-gradient(to right, var(--accent), var(--accent-warm)); border-radius: 2px; }
+
+  /* ---------- AWARDS ---------- */
+  .awards-list { display: grid; gap: 14px; }
+  .award {
+    display: flex; align-items: flex-start; gap: 16px;
+    padding: 18px 22px; border: 1px solid var(--line); border-radius: var(--radius);
+    background: var(--bg-alt);
+  }
+  .award .year {
+    font-family: 'Fraunces', serif; font-weight: 600; font-size: 15px;
+    color: var(--accent-warm); min-width: 78px; padding-top: 1px;
+    font-variant-numeric: tabular-nums;
+  }
+  .award .body strong { color: var(--ink); font-weight: 600; }
+  .award .body { color: var(--ink-2); font-size: 15px; line-height: 1.55; }
+
+  /* ---------- CONTACT ---------- */
+  .contact {
+    padding: 80px 0 90px;
+    text-align: center;
+  }
+  .contact h2 { margin: 0 auto 20px; }
+  .contact .lead { color: var(--ink-2); font-size: 18px; margin-bottom: 36px; max-width: 540px; margin-left: auto; margin-right: auto; }
+  .contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 24px; border-radius: 999px; font-size: 15px; font-weight: 500;
+    transition: all 0.2s ease; border: 1px solid transparent; cursor: pointer;
+    font-family: inherit;
+  }
+  .btn-primary {
+    background: var(--accent); color: #fff; border: none;
+  }
+  .btn-primary:hover { background: #122b3a; transform: translateY(-1px); box-shadow: var(--shadow-md); color: #fff; border: none; }
+  .btn-secondary {
+    background: transparent; color: var(--ink); border-color: var(--line);
+  }
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+  .btn svg { width: 16px; height: 16px; stroke-width: 2; }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    padding: 36px 0 44px; border-top: 1px solid var(--line);
+    color: var(--ink-3); font-size: 13px; text-align: center;
+  }
+  footer a { color: var(--ink-3); border: none; }
+  footer a:hover { color: var(--accent); }
+
+  /* ---------- ANIMATIONS ---------- */
+  .fade-in {
+    opacity: 0; transform: translateY(16px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  @media print {
+    nav, .contact-actions, footer { display: none; }
+    section { padding: 24px 0; border-top: 1px solid #ddd; page-break-inside: avoid; }
+    .hero { padding: 30px 0; }
+    .project-card { background: #f4f1ea; color: var(--ink); box-shadow: none; border: 1px solid var(--line); }
+    .project-card .eyebrow { color: var(--accent-warm); }
+    .project-card p { color: var(--ink-2); }
+    .project-card .tag { background: #fff; color: var(--accent-warm); }
+    body { font-size: 12pt; }
+  }
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="inner">
+    <a href="#top" class="brand">Mohammad Ashikujjaman</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#project">Project</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="eyebrow">Available Sept 2026</div>
+      <h1 class="name serif">Mohammad<br>Ashikujjaman<em>.</em></h1>
+      <p class="tagline">
+        Environmental engineer bridging <strong>water, sustainability and energy transition</strong> — with a petroleum engineering foundation and fluency across six languages.
+      </p>
+      <div class="hero-meta">
+        <div>
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657 13.414 20.9a1.998 1.998 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg>
+          <span><strong>London</strong>, UK</span>
+        </div>
+        <div>
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 0 1 .665 6.479A11.952 11.952 0 0 0 12 20.055a11.952 11.952 0 0 0-6.824-2.998 12.078 12.078 0 0 1 .665-6.479L12 14z"/></svg>
+          <span>MSc, <strong>Imperial College London</strong></span>
+        </div>
+        <div>
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          <span>UK <strong>Graduate Visa</strong> eligible</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">About</div>
+      <h2 class="serif">A rare blend of <em>subsurface engineering, environmental science</em> and cross-cultural fluency.</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm finishing an <strong>MSc in Environmental Engineering at Imperial College London</strong>, following a first-class B.Eng. in Petroleum Engineering from the China University of Petroleum (Beijing), where I graduated with an <strong>89% overall average</strong> and scored 97/100 in Advanced Mathematics.
+          </p>
+          <p>
+            My technical work spans the full environmental stack — water &amp; wastewater treatment in BioWin, reservoir and subsurface simulation in MATLAB, and environmental-impact modelling in Python. But what makes me useful on a team is that I operate across boundaries: between engineering disciplines, between commercial and technical audiences, and between cultures.
+          </p>
+          <p>
+            I've interned at <strong>Microsoft, Alibaba and Transafe</strong>, shipped the Bengali keyboard to users, translated live commercial contracts, and led a multidisciplinary capstone on drilling and reservoir design. I work in six languages and I have lived and studied across Bangladesh, China and the UK.
+          </p>
+          <p>
+            I'm now looking for a UK-based graduate role in <strong>water utilities, environmental consulting, sustainability or energy transition</strong>.
+          </p>
+        </div>
+        <aside class="facts">
+          <h3>At a glance</h3>
+          <ul>
+            <li><span class="k">Degree</span><span class="v">MSc Env. Eng.</span></li>
+            <li><span class="k">University</span><span class="v">Imperial College London</span></li>
+            <li><span class="k">B.Eng. grade</span><span class="v">89% (First class)</span></li>
+            <li><span class="k">Languages</span><span class="v">6 working</span></li>
+            <li><span class="k">Right to work</span><span class="v">UK Graduate visa</span></li>
+            <li><span class="k">Start date</span><span class="v">Sept 2026</span></li>
+            <li><span class="k">Location</span><span class="v">London, UK</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label">Experience</div>
+      <h2 class="serif">Three internships across <em>translation, commerce and software</em> — each one building technical communication chops.</h2>
+      <div class="timeline">
+        <div class="entry highlight">
+          <div class="entry-head">
+            <div class="entry-role">Translation &amp; Coordination Intern</div>
+            <div class="entry-meta">Sept 2023 – Aug 2024</div>
+          </div>
+          <div class="entry-company">Transafe <span class="sep">·</span> <span class="location">Beijing, China</span></div>
+          <ul>
+            <li>Translated and localised technical documentation, HSE reports and commercial contracts between English and Chinese, improving cross-border operational clarity on live energy-sector projects.</li>
+            <li>Interpreted negotiations and standardised technical terminology for sustainability communications, supporting external ESG reporting.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-role">Entrepreneurship &amp; Marketing Intern</div>
+            <div class="entry-meta">Dec 2022 – Feb 2023</div>
+          </div>
+          <div class="entry-company">Alibaba Group <span class="sep">·</span> <span class="location">Beijing, China</span></div>
+          <ul>
+            <li>Designed digital marketing content and regional go-to-market strategies.</li>
+            <li>Adapted technical product features for South Asian markets across Bengali, Hindi and Urdu.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-role">Linguistic Software Intern</div>
+            <div class="entry-meta">Dec 2020 – Feb 2021</div>
+          </div>
+          <div class="entry-company">Microsoft <span class="sep">·</span> <span class="location">Beijing, China</span></div>
+          <ul>
+            <li>Contributed to Bengali keyboard development shipped to Microsoft users.</li>
+            <li>Refined linguistic datasets to improve UX accuracy and localisation coverage for South Asian users.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section id="education">
+    <div class="container">
+      <div class="section-label">Education</div>
+      <h2 class="serif">A dual foundation in <em>subsurface systems and environmental engineering</em>.</h2>
+      <div class="timeline">
+        <div class="entry highlight">
+          <div class="entry-head">
+            <div class="entry-role">MSc, Environmental Engineering</div>
+            <div class="entry-meta">Sept 2025 – Sept 2026 (expected)</div>
+          </div>
+          <div class="entry-company">Imperial College London <span class="sep">·</span> <span class="location">London, UK</span></div>
+          <ul>
+            <li><strong>Coursework:</strong> Sustainable Energy Systems · Water &amp; Wastewater Treatment · Environmental Impact Assessment · Environmental Modelling.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-role">B.Eng., Petroleum Engineering</div>
+            <div class="entry-meta">Sept 2019 – June 2023</div>
+          </div>
+          <div class="entry-company">China University of Petroleum (Beijing) <span class="sep">·</span> <span class="location">Beijing, China</span></div>
+          <ul>
+            <li><strong>Overall grade:</strong> 89% &nbsp;·&nbsp; Advanced Mathematics 97/100 &nbsp;·&nbsp; Production Engineering 92/100.</li>
+            <li><strong>Scholarships:</strong> Full CSC Scholarship (with allowances, 2023–2026); Beijing Government Scholarship (2019); University Full Scholarship (2020–2023).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT ============ -->
+  <section id="project">
+    <div class="container">
+      <div class="section-label">Capstone Project</div>
+      <h2 class="serif">Full-cycle drilling &amp; reservoir simulation.</h2>
+      <div class="project-card">
+        <div class="eyebrow">Oct – Dec 2022 · China University of Petroleum</div>
+        <h3 class="serif">Designing and simulating a complete well-completion programme, end to end.</h3>
+        <p>
+          Led a multidisciplinary team to design and simulate full-cycle drilling and well completion. Analysed heterogeneous geological field data, constructed reservoir models in MATLAB and industry simulation tools, and iterated on completion design against production-performance targets.
+        </p>
+        <p>
+          Proposed technical solutions that improved simulated recovery and drilling efficiency over baseline. Presented findings to faculty and industry advisors; the project received distinction-level marks.
+        </p>
+        <div class="project-tags">
+          <span class="tag">MATLAB</span>
+          <span class="tag">Reservoir Simulation</span>
+          <span class="tag">Well Design</span>
+          <span class="tag">Team Leadership</span>
+          <span class="tag">Field-Data Analysis</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">Skills</div>
+      <h2 class="serif">A toolkit spanning <em>modelling, data and communication</em>.</h2>
+      <div class="skills-grid">
+        <div class="skill-block">
+          <h3>
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+            Programming &amp; Software
+          </h3>
+          <div class="chips">
+            <span class="chip">MATLAB</span>
+            <span class="chip">Python</span>
+            <span class="chip">C</span>
+            <span class="chip">HTML</span>
+            <span class="chip">BioWin</span>
+            <span class="chip">Reservoir Sim Tools</span>
+            <span class="chip">Excel / PowerPoint / Word</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <h3>
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 0 0-1.022-.547l-2.387-.477a6 6 0 0 0-3.86.517l-.318.158a6 6 0 0 1-3.86.517L6.05 15.21a2 2 0 0 0-1.806.547M8 4h8l-1 9a3 3 0 0 1-3 3 3 3 0 0 1-3-3L8 4z"/></svg>
+            Engineering Domains
+          </h3>
+          <div class="chips">
+            <span class="chip">Water &amp; Wastewater Treatment</span>
+            <span class="chip">Environmental Modelling</span>
+            <span class="chip">Environmental Impact Assessment</span>
+            <span class="chip">Reservoir Simulation</span>
+            <span class="chip">Data Analysis</span>
+            <span class="chip">Project Coordination</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <h3>
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a4 4 0 0 0-3-3.87M9 20H4v-2a4 4 0 0 1 3-3.87m6-5a4 4 0 1 0-4 4 4 4 0 0 0 4-4zm6 0a4 4 0 1 1-4-4 4 4 0 0 1 4 4z"/></svg>
+            Professional
+          </h3>
+          <div class="chips">
+            <span class="chip">Technical Translation</span>
+            <span class="chip">Cross-cultural Communication</span>
+            <span class="chip">Stakeholder Reporting</span>
+            <span class="chip">Team Leadership</span>
+            <span class="chip">Digital Marketing</span>
+            <span class="chip">Localisation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LANGUAGES ============ -->
+  <section id="languages">
+    <div class="container">
+      <div class="section-label">Languages</div>
+      <h2 class="serif">Working across <em>six languages</em> on three continents.</h2>
+      <div class="lang-grid">
+        <div class="lang"><div class="l-name">Bengali</div><div class="l-level">Native</div><div class="bar"><span style="width:100%"></span></div></div>
+        <div class="lang"><div class="l-name">English</div><div class="l-level">Fluent</div><div class="bar"><span style="width:96%"></span></div></div>
+        <div class="lang"><div class="l-name">Hindi</div><div class="l-level">Fluent</div><div class="bar"><span style="width:92%"></span></div></div>
+        <div class="lang"><div class="l-name">Chinese</div><div class="l-level">HSK-4</div><div class="bar"><span style="width:70%"></span></div></div>
+        <div class="lang"><div class="l-name">Urdu</div><div class="l-level">Intermediate</div><div class="bar"><span style="width:58%"></span></div></div>
+        <div class="lang"><div class="l-name">Arabic</div><div class="l-level">Basic</div><div class="bar"><span style="width:30%"></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AWARDS ============ -->
+  <section id="awards">
+    <div class="container">
+      <div class="section-label">Awards &amp; Honours</div>
+      <h2 class="serif">Recognised across scholarship, academics and culture.</h2>
+      <div class="awards-list">
+        <div class="award">
+          <div class="year">2023 – 26</div>
+          <div class="body"><strong>CSC Scholarship</strong> — Full scholarship with allowances, awarded by the China Scholarship Council for MSc studies at Imperial College London.</div>
+        </div>
+        <div class="award">
+          <div class="year">2020 – 23</div>
+          <div class="body"><strong>University Full Scholarship</strong> — Awarded for undergraduate studies at the China University of Petroleum (Beijing).</div>
+        </div>
+        <div class="award">
+          <div class="year">2019</div>
+          <div class="body"><strong>Beijing Government Scholarship</strong> — Full scholarship awarded on entry to CUPB.</div>
+        </div>
+        <div class="award">
+          <div class="year">2019 – 21</div>
+          <div class="body"><strong>Excellent International Student Cadre</strong> — University-level recognition for leadership and academic performance.</div>
+        </div>
+        <div class="award">
+          <div class="year">2021</div>
+          <div class="body"><strong>"Oriental Cup" Chinese Calligraphy Contest</strong> — Excellent Award.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-label">Get in touch</div>
+      <h2 class="serif">Let's build <em>something useful</em>.</h2>
+      <p class="lead">
+        Open to graduate engineer and consultant roles across the UK in water, sustainability, environmental consulting and energy transition.
+      </p>
+      <div class="contact-actions">
+        <a href="mailto:mdashikujjaman274@gmail.com" class="btn btn-primary">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/></svg>
+          Email me
+        </a>
+        <button id="copyEmailBtn" class="btn btn-secondary" type="button">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-2m-6-9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
+          <span id="copyEmailTxt">Copy email</span>
+        </button>
+        <a href="tel:+447405580244" class="btn btn-secondary">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.28a1 1 0 0 1 .95.68l1.5 4.49a1 1 0 0 1-.5 1.21l-2.26 1.13a11 11 0 0 0 5.52 5.52l1.13-2.26a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .68.95V19a2 2 0 0 1-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg>
+          07405 580244
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; <span id="year"></span> Mohammad Ashikujjaman &nbsp;·&nbsp; London, UK &nbsp;·&nbsp; <a href="mailto:mdashikujjaman274@gmail.com">mdashikujjaman274@gmail.com</a></p>
+  </div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Nav shadow on scroll
+  const nav = document.getElementById('nav');
+  const onScroll = () => { nav.classList.toggle('scrolled', window.scrollY > 10); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Fade-in on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('section, .entry, .skill-block, .lang, .award, .project-card').forEach(el => {
+    el.classList.add('fade-in'); io.observe(el);
+  });
+
+  // Copy email
+  const copyBtn = document.getElementById('copyEmailBtn');
+  const copyTxt = document.getElementById('copyEmailTxt');
+  copyBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('mdashikujjaman274@gmail.com');
+      copyTxt.textContent = 'Copied!';
+      setTimeout(() => { copyTxt.textContent = 'Copy email'; }, 1800);
+    } catch {
+      copyTxt.textContent = 'mdashikujjaman274@gmail.com';
+    }
+  });
+</script>
+
+</body>
+</html>
