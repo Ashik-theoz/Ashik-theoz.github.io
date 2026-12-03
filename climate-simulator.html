@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLIM-SIM — London Climate Engineering Simulator | Ashikujjaman Mohammad</title>
+<meta name="description" content="An interactive Streamlit model of London flood risk, drought risk and temperature anomaly over 80+ years, with Monte Carlo sensitivity and IPCC SSP scenarios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className += ' js';</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="scene-canvas" class="scene-canvas" data-scene="clim" aria-hidden="true"></canvas>
+<div class="scene-scrim" aria-hidden="true"></div>
+
+
+<header class="mast">
+  <div class="shell mast-in">
+    <a class="mast-id" href="index.html"><b>A.MOHAMMAD</b> &nbsp;/&nbsp; ENV. ENG.</a>
+    <nav class="mast-links">
+      <a href="wwtp.html">WW-75K</a>
+      <a href="pfas-lca.html">PFAS-LCA</a>
+      <a href="climate-simulator.html" aria-current="page" class="mast-hide">CLIM-SIM</a>
+      <a href="pyrolysis.html" class="mast-hide">PYR-12T</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="phead">
+  <div class="shell">
+    <a class="backlink" href="index.html#projects">&#8592; All projects</a>
+    <span class="phead-tag">CLIM-SIM &middot; Software, independent build</span>
+    <h1>Move four dials, watch London flood or dry out for eighty years</h1>
+    <p class="phead-lede">An interactive climate engineering model for London, built in Python and Streamlit —
+    around 2,200 lines of production code, shipped as something you can actually open and use.</p>
+    <div class="tb-meta">
+      <span>Python / Streamlit</span>
+      <span>~2,200 lines</span>
+      <span>Monte Carlo</span>
+      <span>IPCC SSP library</span>
+      <span>HadCRUT5</span>
+    </div>
+  </div>
+</section>
+
+<main class="sec" style="border-top:1px solid var(--rule);padding-top:clamp(40px,5vw,64px)">
+  <div class="shell">
+
+    <div class="readouts rv" style="margin-bottom:clamp(38px,5vw,58px)">
+      <div class="readout"><span class="ro-val">80+ yrs</span><span class="ro-lab">Projection horizon</span></div>
+      <div class="readout"><span class="ro-val">4</span><span class="ro-lab">Live model inputs</span></div>
+      <div class="readout"><span class="ro-val">3</span><span class="ro-lab">Risk outputs</span></div>
+      <div class="readout"><span class="ro-val">~2,200</span><span class="ro-lab">Lines of Python</span></div>
+    </div>
+
+    <div class="cols">
+      <div class="prose rv">
+        <h3>Why build it</h3>
+        <p>Climate projections usually reach people as a finished chart: someone else's assumptions, already
+        resolved. That's fine for a report and useless for a conversation about what a city should build. I wanted
+        a version you can push on.</p>
+
+        <h3>What it does</h3>
+        <p>Set four things — atmospheric <strong>CO₂ in ppm</strong>, the <strong>rainfall</strong> shift, how much
+        <strong>green infrastructure</strong> the city puts in, and how far <strong>urbanisation</strong> runs — and
+        the model returns London's <strong>flood risk</strong>, <strong>drought risk</strong> and
+        <strong>temperature anomaly</strong> across an 80-year horizon. Change one dial and the curves move.</p>
+
+        <h3>What's underneath</h3>
+        <p>A <strong>Monte Carlo sensitivity pass</strong> runs the model repeatedly across the plausible parameter
+        space, so uncertainty is drawn rather than implied — you see the spread, not a single confident line.
+        A library of <strong>IPCC SSP scenarios</strong> loads as starting points for anyone who wants the standard
+        pathways rather than their own numbers. And the projection is spliced onto the
+        <strong>HadCRUT5</strong> historical record, so it begins from measured temperature rather than from zero.</p>
+
+        <h3>Built like a product</h3>
+        <p>Dark interface, animated entry, responsive down to a phone, and a splash screen on load. That last part
+        isn't decoration — a model nobody opens twice is a model nobody uses. If the tool is meant to change how
+        someone thinks about flood risk, it has to survive first contact.</p>
+
+        <a class="lnk" href="https://github.com/Ashik-theoz/climate-simulator" target="_blank" rel="noopener">View the repository &#8599;</a>
+      </div>
+
+      <div>
+        <div class="panel rv">
+          <p class="panel-h">Controls &rarr; response</p>
+          <div class="io">
+            <div class="io-row"><span class="io-k">CO₂ concentration</span><span class="io-v">ppm</span></div>
+            <div class="io-row"><span class="io-k">Rainfall</span><span class="io-v">% change</span></div>
+            <div class="io-row"><span class="io-k">Green infrastructure</span><span class="io-v">% cover</span></div>
+            <div class="io-row"><span class="io-k">Urbanisation</span><span class="io-v">% change</span></div>
+          </div>
+          <div class="train" style="margin:20px 0;justify-content:center">
+            <span class="arw">&#9660;</span>
+            <span class="chip chip--key">Coupled model + Monte Carlo</span>
+            <span class="arw">&#9660;</span>
+          </div>
+          <div class="io">
+            <div class="io-row"><span class="io-k">Flood risk</span><span class="io-v accent">indexed, per year</span></div>
+            <div class="io-row"><span class="io-k">Drought risk</span><span class="io-v accent">indexed, per year</span></div>
+            <div class="io-row"><span class="io-k">Temperature anomaly</span><span class="io-v accent">°C vs baseline</span></div>
+            <div class="io-row"><span class="io-k">Horizon</span><span class="io-v">80+ years</span></div>
+          </div>
+        </div>
+
+        <div class="panel rv">
+          <p class="panel-h">Build</p>
+          <div class="io">
+            <div class="io-row"><span class="io-k">Language</span><span class="io-v">Python</span></div>
+            <div class="io-row"><span class="io-k">Framework</span><span class="io-v">Streamlit</span></div>
+            <div class="io-row"><span class="io-k">Codebase</span><span class="io-v accent">~2,200 lines</span></div>
+            <div class="io-row"><span class="io-k">Uncertainty</span><span class="io-v">Monte Carlo sampling</span></div>
+            <div class="io-row"><span class="io-k">Scenario library</span><span class="io-v">IPCC SSP</span></div>
+            <div class="io-row"><span class="io-k">Historical baseline</span><span class="io-v">HadCRUT5 splice</span></div>
+            <div class="io-row"><span class="io-k">Interface</span><span class="io-v">Dark, responsive</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="pagenav">
+      <a href="pfas-lca.html">
+        <span class="pn-dir">&#8592; Previous</span>
+        <span class="pn-name">PFAS sorbent LCA</span>
+      </a>
+      <a href="pyrolysis.html">
+        <span class="pn-dir">Next &#8594;</span>
+        <span class="pn-name">Tyre pyrolysis venture</span>
+      </a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <p class="foot-line">Open to graduate roles from September 2026</p>
+    <a class="mail" href="mailto:mdashikujjaman274@gmail.com">mdashikujjaman274@gmail.com</a>
+    <div class="foot-meta">
+      <span>London, United Kingdom</span>
+      <span><a href="https://github.com/Ashik-theoz/climate-simulator" target="_blank" rel="noopener">GitHub &#8599;</a></span>
+      <span>Ashikujjaman Mohammad &copy; 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scene3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

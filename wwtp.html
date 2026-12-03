@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WW-75K — Wastewater Treatment Plant | Ashikujjaman Mohammad</title>
+<meta name="description" content="Full-scale 75,000 PE wastewater treatment plant designed in BioWin: IFAS secondary treatment, anaerobic digestion, net-zero carbon, sized for a 5 °C winter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className += ' js';</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="scene-canvas" class="scene-canvas" data-scene="wwtp" aria-hidden="true"></canvas>
+<div class="scene-scrim" aria-hidden="true"></div>
+
+
+<header class="mast">
+  <div class="shell mast-in">
+    <a class="mast-id" href="index.html"><b>A.MOHAMMAD</b> &nbsp;/&nbsp; ENV. ENG.</a>
+    <nav class="mast-links">
+      <a href="wwtp.html" aria-current="page">WW-75K</a>
+      <a href="pfas-lca.html">PFAS-LCA</a>
+      <a href="climate-simulator.html" class="mast-hide">CLIM-SIM</a>
+      <a href="pyrolysis.html" class="mast-hide">PYR-12T</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="phead">
+  <div class="shell">
+    <a class="backlink" href="index.html#projects">&#8592; All projects</a>
+    <span class="phead-tag">WW-75K &middot; Process design</span>
+    <h1>A treatment works for 75,000 people, sized for a British winter</h1>
+    <p class="phead-lede">A full-scale wastewater treatment plant designed end to end and simulated in BioWin —
+    IFAS secondary treatment, anaerobic digestion, and a net-zero carbon strategy.</p>
+    <div class="tb-meta">
+      <span>Imperial College London</span>
+      <span>CIVE70049</span>
+      <span>Group 9</span>
+      <span>Spring 2026</span>
+    </div>
+  </div>
+</section>
+
+<main class="sec" style="border-top:1px solid var(--rule);padding-top:clamp(40px,5vw,64px)">
+  <div class="shell">
+
+    <div class="readouts rv" style="margin-bottom:clamp(38px,5vw,58px)">
+      <div class="readout"><span class="ro-val">75,000</span><span class="ro-lab">PE design load</span></div>
+      <div class="readout"><span class="ro-val">£26.6M</span><span class="ro-lab">CAPEX</span></div>
+      <div class="readout"><span class="ro-val">£1.92M</span><span class="ro-lab">OPEX per year</span></div>
+      <div class="readout"><span class="ro-val">5&nbsp;°C</span><span class="ro-lab">Winter design case</span></div>
+      <div class="readout"><span class="ro-val">Net&nbsp;zero</span><span class="ro-lab">Carbon strategy</span></div>
+    </div>
+
+    <div class="cols">
+      <div class="prose rv">
+        <h3>The brief</h3>
+        <p>Design a wastewater treatment works for a population equivalent of <strong>75,000</strong> that meets
+        <strong>UWWTR 1994</strong> discharge consent, costs what a UK water company would actually pay, and reaches
+        net zero on operational carbon. Not a sketch — a plant sized unit by unit, with a capital estimate and an
+        annual operating cost attached to it.</p>
+
+        <h3>Why the cold case decided everything</h3>
+        <p>Nitrification is the bottleneck in any consented works, and nitrifying bacteria slow sharply as water
+        cools. A plant sized on an annual average temperature will meet its ammonia limit in August and breach it in
+        February. We designed against a <strong>5&nbsp;°C</strong> winter case instead.</p>
+        <p>That decision drove the secondary stage toward <strong>IFAS</strong> — integrated fixed-film activated
+        sludge, where plastic media inside the aeration tanks hold a resident biofilm. The slow-growing nitrifiers
+        stay attached instead of washing out with the sludge, so treatment capacity survives the cold without
+        building a much larger conventional tank. It costs more aeration up front and buys year-round compliance.</p>
+
+        <h3>Closing the carbon balance</h3>
+        <p>Sludge is thickened and sent to <strong>anaerobic digestion</strong>. The biogas comes back through CHP as
+        heat and power, offsetting a large share of the aeration demand — which is where most of a treatment works'
+        energy goes. The residual gap is closed within the net-zero strategy rather than left as an assumption.</p>
+
+        <h3>What I took from it</h3>
+        <p>Running the plant in <strong>BioWin</strong> is the part that transfers. It is the same tool the industry
+        uses to check a design before anyone pours concrete, and it forces you to be honest: a mass balance that
+        works on paper will still fail in the simulator if the kinetics don't hold.</p>
+      </div>
+
+      <div>
+        <div class="panel rv">
+          <p class="panel-h">Process train</p>
+          <div class="train">
+            <span class="train-lab">Water line</span>
+            <span class="chip">Inlet</span><span class="arw">&#9654;</span>
+            <span class="chip">Screening</span><span class="arw">&#9654;</span>
+            <span class="chip">Grit removal</span><span class="arw">&#9654;</span>
+            <span class="chip">Primary settlement</span><span class="arw">&#9654;</span>
+            <span class="chip chip--key">IFAS aeration</span><span class="arw">&#9654;</span>
+            <span class="chip">Final settlement</span><span class="arw">&#9654;</span>
+            <span class="chip">Discharge</span>
+          </div>
+          <div class="train">
+            <span class="train-lab">Sludge line</span>
+            <span class="chip">Thickening</span><span class="arw">&#9654;</span>
+            <span class="chip chip--key">Anaerobic digestion</span><span class="arw">&#9654;</span>
+            <span class="chip">Biogas CHP</span><span class="arw">&#9654;</span>
+            <span class="chip">Dewatering</span><span class="arw">&#9654;</span>
+            <span class="chip">Cake off-site</span>
+          </div>
+        </div>
+
+        <div class="panel rv">
+          <p class="panel-h">Design basis</p>
+          <div class="io">
+            <div class="io-row"><span class="io-k">Design population</span><span class="io-v">75,000 PE</span></div>
+            <div class="io-row"><span class="io-k">Winter design temperature</span><span class="io-v accent">5 °C</span></div>
+            <div class="io-row"><span class="io-k">Secondary process</span><span class="io-v">IFAS</span></div>
+            <div class="io-row"><span class="io-k">Sludge treatment</span><span class="io-v">Anaerobic digestion + CHP</span></div>
+            <div class="io-row"><span class="io-k">Consent basis</span><span class="io-v">UWWTR 1994</span></div>
+            <div class="io-row"><span class="io-k">Simulation</span><span class="io-v">BioWin</span></div>
+          </div>
+        </div>
+
+        <div class="panel rv">
+          <p class="panel-h">Cost</p>
+          <div class="io">
+            <div class="io-row"><span class="io-k">Capital cost</span><span class="io-v accent">£26.6M</span></div>
+            <div class="io-row"><span class="io-k">Operating cost</span><span class="io-v accent">£1.92M / year</span></div>
+            <div class="io-row"><span class="io-k">Carbon target</span><span class="io-v">Net zero, operational</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="pagenav">
+      <a href="pyrolysis.html">
+        <span class="pn-dir">&#8592; Previous</span>
+        <span class="pn-name">Tyre pyrolysis venture</span>
+      </a>
+      <a href="pfas-lca.html">
+        <span class="pn-dir">Next &#8594;</span>
+        <span class="pn-name">PFAS sorbent LCA</span>
+      </a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <p class="foot-line">Open to graduate roles from September 2026</p>
+    <a class="mail" href="mailto:mdashikujjaman274@gmail.com">mdashikujjaman274@gmail.com</a>
+    <div class="foot-meta">
+      <span>London, United Kingdom</span>
+      <span><a href="index.html">Back to start</a></span>
+      <span>Ashikujjaman Mohammad &copy; 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scene3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

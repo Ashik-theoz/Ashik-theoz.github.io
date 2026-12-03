@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PFAS-LCA — Sorbent Life Cycle Assessment | Ashikujjaman Mohammad</title>
+<meta name="description" content="Cradle-to-gate LCA comparing four PFAS-selective sorbent manufacturing pathways in SimaPro. Solvent recovery cuts climate impact by 57–86%.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className += ' js';</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="scene-canvas" class="scene-canvas" data-scene="pfas" aria-hidden="true"></canvas>
+<div class="scene-scrim" aria-hidden="true"></div>
+
+
+<header class="mast">
+  <div class="shell mast-in">
+    <a class="mast-id" href="index.html"><b>A.MOHAMMAD</b> &nbsp;/&nbsp; ENV. ENG.</a>
+    <nav class="mast-links">
+      <a href="wwtp.html">WW-75K</a>
+      <a href="pfas-lca.html" aria-current="page">PFAS-LCA</a>
+      <a href="climate-simulator.html" class="mast-hide">CLIM-SIM</a>
+      <a href="pyrolysis.html" class="mast-hide">PYR-12T</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="phead">
+  <div class="shell">
+    <a class="backlink" href="index.html#projects">&#8592; All projects</a>
+    <span class="phead-tag">PFAS-LCA &middot; MSc dissertation</span>
+    <h1>Four ways to make a PFAS sorbent. One thing decided the footprint.</h1>
+    <p class="phead-lede">An industry-partnered, cradle-to-gate life cycle assessment comparing four manufacturing
+    pathways for a PFAS-selective sorbent — and finding that solvent recovery outweighs every other choice.</p>
+    <div class="tb-meta">
+      <span>ISO 14040 / 14044</span>
+      <span>Cradle-to-gate</span>
+      <span>SimaPro + Ecoinvent</span>
+      <span>Environmental Footprint 3.1</span>
+      <span>Under NDA</span>
+    </div>
+  </div>
+</section>
+
+<main class="sec" style="border-top:1px solid var(--rule);padding-top:clamp(40px,5vw,64px)">
+  <div class="shell">
+
+    <div class="readouts rv" style="margin-bottom:clamp(38px,5vw,58px)">
+      <div class="readout"><span class="ro-val">4</span><span class="ro-lab">Pathways compared</span></div>
+      <div class="readout"><span class="ro-val">57&ndash;86%</span><span class="ro-lab">Climate impact cut</span></div>
+      <div class="readout"><span class="ro-val">80&ndash;95%</span><span class="ro-lab">Solvent recovery range</span></div>
+      <div class="readout"><span class="ro-val">43&times;</span><span class="ro-lab">Better than GAC, best case</span></div>
+    </div>
+
+    <div class="cols">
+      <div class="prose rv">
+        <h3>The question</h3>
+        <p>PFAS-selective sorbents outperform granular activated carbon at the point of treatment — they capture
+        more per unit of material and hold it more tightly. What nobody had answered for this material is what it
+        costs the environment to <em>make</em> them, and whether that manufacturing debt cancels the treatment
+        benefit.</p>
+
+        <h3>Method</h3>
+        <p>A cradle-to-gate LCA built to <strong>ISO 14040 / 14044</strong>, modelled in <strong>SimaPro</strong>
+        against the <strong>Ecoinvent</strong> database and characterised with <strong>Environmental Footprint
+        3.1</strong>. Four candidate manufacturing pathways were inventoried on a common functional unit so the
+        comparison was like for like, then run through a sensitivity analysis on the parameters the manufacturer
+        could realistically change.</p>
+
+        <h3>The result</h3>
+        <p>Across every pathway the answer converged on one lever: <strong>solvent recovery</strong>. Not the
+        chemistry, not the precursor, not the energy mix — how much of the process solvent is captured and put
+        back into the next batch.</p>
+        <p>Take recovery to <strong>80–95%</strong> and climate impact falls by <strong>57–86%</strong>. At the top
+        of that range the sorbent lands roughly <strong>43× below GAC</strong> per unit of treatment delivered.
+        Below that range, the manufacturing burden erodes the advantage the material has at the tap.</p>
+        <p>The practical consequence is that this is a plant-engineering decision, not a materials-science one.
+        The sorbent's environmental case is made or lost in the solvent recovery column.</p>
+
+        <p class="note">Industry-partnered and under NDA. Sorbent chemistries, supplier inventories and absolute
+        impact figures are withheld here. The relationships and ranges shown are the reportable result.</p>
+      </div>
+
+      <div>
+        <div class="panel rv">
+          <p class="panel-h">Solvent recovery sensitivity</p>
+          <div class="rig-val"><span id="redOut">0</span>%<small>Reduction in climate impact</small></div>
+          <div class="rig-bar"><div class="rig-fill" id="redFill"></div></div>
+          <div class="rig-ctl">
+            <label for="recov">Solvent recovery rate</label>
+            <output id="recovOut" for="recov">0%</output>
+          </div>
+          <input type="range" id="recov" min="0" max="95" step="1" value="0" aria-describedby="rigCap">
+          <p class="rig-cap" id="rigCap">Drag to move along the recovery axis. The curve is interpolated across the
+          study's reported range (57% at 80% recovery, 86% at 95%) for illustration; full inventory available on
+          request, subject to NDA.</p>
+        </div>
+
+        <div class="panel rv">
+          <p class="panel-h">Study parameters</p>
+          <div class="io">
+            <div class="io-row"><span class="io-k">Scope</span><span class="io-v">Cradle-to-gate</span></div>
+            <div class="io-row"><span class="io-k">Standard</span><span class="io-v">ISO 14040 / 14044</span></div>
+            <div class="io-row"><span class="io-k">Software</span><span class="io-v">SimaPro</span></div>
+            <div class="io-row"><span class="io-k">Inventory database</span><span class="io-v">Ecoinvent</span></div>
+            <div class="io-row"><span class="io-k">Impact method</span><span class="io-v">Environmental Footprint 3.1</span></div>
+            <div class="io-row"><span class="io-k">Pathways</span><span class="io-v accent">4, common functional unit</span></div>
+            <div class="io-row"><span class="io-k">Benchmark</span><span class="io-v">Granular activated carbon</span></div>
+          </div>
+        </div>
+
+        <div class="panel rv">
+          <p class="panel-h">Output</p>
+          <div class="io">
+            <div class="io-row"><span class="io-k">Research poster</span><span class="io-v accent">Live</span></div>
+            <div class="io-row"><span class="io-k">Written paper</span><span class="io-v accent">Peer-review format</span></div>
+            <div class="io-row"><span class="io-k">Partner</span><span class="io-v">Industry, undisclosed</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="pagenav">
+      <a href="wwtp.html">
+        <span class="pn-dir">&#8592; Previous</span>
+        <span class="pn-name">Wastewater treatment plant</span>
+      </a>
+      <a href="climate-simulator.html">
+        <span class="pn-dir">Next &#8594;</span>
+        <span class="pn-name">London climate simulator</span>
+      </a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <p class="foot-line">Open to graduate roles from September 2026</p>
+    <a class="mail" href="mailto:mdashikujjaman274@gmail.com">mdashikujjaman274@gmail.com</a>
+    <div class="foot-meta">
+      <span>London, United Kingdom</span>
+      <span><a href="index.html">Back to start</a></span>
+      <span>Ashikujjaman Mohammad &copy; 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="scene3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
